@@ -1,0 +1,13 @@
+# Frameworks
+flask
+
+# --- Optimized PyTorch Installation for CPU-only servers ---
+# This tells pip to use PyTorch's special repository for CPU builds
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+pytorch-crf
+
+# Transformers and dependencies
+transformers
+seqeval
+huggingface-hub
